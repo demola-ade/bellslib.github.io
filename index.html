@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Library</title>
+  <link rel="icon" type="image/png" href="images/crest.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="nav">
+    <div class="nav__inner">
+      <a href="#home" class="nav__logo" aria-label="Bells University of Technology Library, home">
+        <img src="images/crest.png" alt="">
+      </a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav__links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#news">News</a>
+        <!-- Replace the href below with the real Bells website URL -->
+        <a href="https://example.com" target="_blank" rel="noopener noreferrer">Bells website</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero__inner">
+      <h1 class="hero__title">
+        Welcome to the Bellstech Library, a place to discover, learn and grow
+      </h1>
+
+      <div class="hero__video">
+        <!-- Replace with your video: <source src="your-video.mp4" type="video/mp4"> -->
+        <video controls preload="metadata" playsinline>
+          <source src="" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <section class="marquee" aria-label="Bells University Library announcement">
+    <div class="marquee__track">
+      <div class="marquee__group">
+        <span class="marquee__item">BELLS UNIVERSITY LIBRARY IS FULLY EQUIPPED &amp; POISED TO HELP YOU ACHIEVE ACADEMIC EXCELLENCE</span>
+        <span class="marquee__dot" aria-hidden="true"></span>
+        <span class="marquee__item" aria-hidden="true">BELLS UNIVERSITY LIBRARY IS FULLY EQUIPPED &amp; POISED TO HELP YOU ACHIEVE ACADEMIC EXCELLENCE</span>
+        <span class="marquee__dot" aria-hidden="true"></span>
+      </div>
+      <div class="marquee__group" aria-hidden="true">
+        <span class="marquee__item">BELLS UNIVERSITY LIBRARY IS FULLY EQUIPPED &amp; POISED TO HELP YOU ACHIEVE ACADEMIC EXCELLENCE</span>
+        <span class="marquee__dot"></span>
+        <span class="marquee__item">BELLS UNIVERSITY LIBRARY IS FULLY EQUIPPED &amp; POISED TO HELP YOU ACHIEVE ACADEMIC EXCELLENCE</span>
+        <span class="marquee__dot"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section class="quote">
+    <blockquote class="quote__inner">
+      <p class="quote__text">
+        &ldquo;The library is the temple of learning, and learning has liberated more people than all the wars in history.&rdquo;
+      </p>
+      <footer class="quote__author">
+        <cite>Carl T. Rowan</cite>
+      </footer>
+    </blockquote>
+  </section>
+
+  <!-- LEARNING ANYWHERE -->
+  <section class="learning">
+    <div class="learning__inner">
+      <header class="learning__header">
+        <h2 class="learning__title">Learning Anywhere, Whenever</h2>
+        <p class="learning__sub">
+          Search the catalogue, read course textbooks and use library resources from the reading room, your hostel or your phone.
+        </p>
+      </header>
+
+      <div class="learning__grid">
+        <article class="learning__card">
+          <div class="learning__media">
+            <img src="images/kortext.jpg" alt="A student browsing library shelves beside a Kortext digital textbook banner" style="object-position: 62% 50%;" loading="lazy">
+            <span class="learning__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></svg>
+            </span>
+          </div>
+          <h3 class="learning__name">Kortext</h3>
+          <p class="learning__desc">Read your course textbooks on any device, on or off campus.</p>
+        </article>
+
+        <article class="learning__card">
+          <div class="learning__media">
+            <img src="images/intranet.jpg" alt="A presenter smiling at a lectern with a laptop in the library" style="object-position: 57% 50%;" loading="lazy">
+            <span class="learning__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></svg>
+            </span>
+          </div>
+          <h3 class="learning__name">Intranet-based</h3>
+          <p class="learning__desc">Search the catalogue and campus resources through the university network.</p>
+        </article>
+
+        <article class="learning__card">
+          <div class="learning__media">
+            <img src="images/online.jpg" alt="Library shelves filled with books and archive boxes" loading="lazy">
+            <span class="learning__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </span>
+          </div>
+          <h3 class="learning__name">Online 24/7</h3>
+          <p class="learning__desc">Reach e-resources day or night, whenever you study.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS DAILY -->
+  <section class="news" id="news">
+    <div class="news__inner">
+      <header class="news__header">
+        <h2 class="news__title">News Daily</h2>
+        <p class="news__sub">Stay updated with important news and trends in the society</p>
+      </header>
+
+      <!--
+        Each bubble shows a logo from images/news/<name>.png once the file exists.
+        Until then it shows the newspaper name.
+        Links marked TODO point to a web search until the official site is confirmed.
+      -->
+      <div class="news__grid" id="newsGrid">
+        <a class="news__bubble" href="https://www.google.com/search?q=Nigerian+Pilot+newspaper" target="_blank" rel="noopener noreferrer" aria-label="Nigerian Pilot Newspaper"> <!-- TODO: official site -->
+          <img src="images/news/nigerian-pilot.png" alt="" onload="this.parentNode.classList.add('has-logo')">
+          <span class="news__name">Nigerian Pilot</span>
+        </a>
+        <a class="news__bubble" href="https://blueprint.ng" target="_blank" rel="noopener noreferrer" aria-label="Blueprint Newspaper">
+          <img src="images/news/blueprint.png" alt="" onload="this.parentNode.classList.add('has-logo')">
+          <span class="news__name">Blueprint</span>
+        </a>
+        <a class="news__bubble" href="https://businessday.ng" target="_blank" rel="noopener noreferrer" aria-label="Business Day">
+          <img src="images/news/business-day.png" alt="" onload="this.parentNode.classList.add('has-logo')">
+          <span class="news__name">Business Day</span>
+        </a>
+        <a class="news__bubble" href="https://hallmarknews.com" target="_blank" rel="noopener noreferrer" aria-label="Business Hallmark">
+          <img src="images/news/business-hallmark.png" alt="" onload="this.parentNode.classList.add('has-logo')">
+          <span class="news__name">Business Hallmark</span>
+        </a>
+        <a class="news__bubble" href="https://www.google.com/search?q=Nigerian+Compass+newspaper" target="_blank" rel="noopener noreferrer" aria-label="Compass"> <!-- TODO: official site -->
+          <img src="images/news/compass.png" alt="" onload="this.parentNode.classList.add('has-logo')">
+          <span class="news__name">Compass</span>
+        </a>
+        <a class="news__bubble" href="https://www.google.com/search?q=Daily+Champion+Nigeria+newspaper" target="_blank" rel="noopener noreferrer" aria-label="Daily Champion"> <!-- TODO: official site -->
+          <img src="images/news/daily-champion.png" alt="" onload="this.parentNode.classList.add('has-logo')">
+          <span class="news__name">Daily Champion</span>
+        </a>
+        <a class="news__bubble" href="https://dailytimesng.com" target="_blank" rel="noopener noreferrer" aria-label="Daily Times of Nigeria"> <!-- TODO: confirm -->
+          <img src="images/news/daily-times.png" alt="" onload="this.parentNode.classList.add('has-logo')">
+          <span class="news__name">Daily Times</span>
+        </a>
+        <a class="news__bubble" href="https://guardian.ng" target="_blank" rel="noopener noreferrer" aria-label="The Guardian">
+          <img src="images/news/the-guardian.png" alt="" onload="this.parentNode.classList.add('has-logo')">
+          <span class="news__name">The Guardian</span>
+        </a>
+        <a class="news__bubble" href="https://independent.ng" target="_blank" rel="noopener noreferrer" aria-label="Independent"> <!-- TODO: confirm -->
+          <img src="images/news/independent.png" alt="" onload="this.parentNode.classList.add('has-logo')">
+          <span class="news__name">Independent</span>
+        </a>
+        <a class="news__bubble" href="https://leadership.ng" target="_blank" rel="noopener noreferrer" aria-label="Leadership">
+          <img src="images/news/leadership.png" alt="" onload="this.parentNode.classList.add('has-logo')">
+          <span class="news__name">Leadership</span>
+        </a>
+        <a class="news__bubble" href="https://nationalmirroronline.net" target="_blank" rel="noopener noreferrer" aria-label="National Mirror"> <!-- TODO: confirm -->
+          <img src="images/news/national-mirror.png" alt="" onload="this.parentNode.classList.add('has-logo')">
+          <span class="news__name">National Mirror</span>
+        </a>
+        <a class="news__bubble" href="https://thenationonlineng.net" target="_blank" rel="noopener noreferrer" aria-label="The Nation"> <!-- TODO: confirm -->
+          <img src="images/news/the-nation.png" alt="" onload="this.parentNode.classList.add('has-logo')">
+          <span class="news__name">The Nation</span>
+        </a>
+        <a class="news__bubble" href="https://nationalnetworkonline.com" target="_blank" rel="noopener noreferrer" aria-label="National Network"> <!-- TODO: confirm -->
+          <img src="images/news/national-network.png" alt="" onload="this.parentNode.classList.add('has-logo')">
+          <span class="news__name">National Network</span>
+        </a>
+        <a class="news__bubble" href="https://newtelegraphng.com" target="_blank" rel="noopener noreferrer" aria-label="New Telegraph">
+          <img src="images/news/new-telegraph.png" alt="" onload="this.parentNode.classList.add('has-logo')">
+          <span class="news__name">New Telegraph</span>
+        </a>
+        <a class="news__bubble" href="https://www.google.com/search?q=Newsday+Nigeria+newspaper" target="_blank" rel="noopener noreferrer" aria-label="Newsday"> <!-- TODO: official site -->
+          <img src="images/news/newsday.png" alt="" onload="this.parentNode.classList.add('has-logo')">
+          <span class="news__name">Newsday</span>
+        </a>
+        <a class="news__bubble" href="https://nigeriannewsdirect.com" target="_blank" rel="noopener noreferrer" aria-label="Newsdirect">
+          <img src="images/news/newsdirect.png" alt="" onload="this.parentNode.classList.add('has-logo')">
+          <span class="news__name">Newsdirect</span>
+        </a>
+        <a class="news__bubble" href="https://newswatchtimesng.com" target="_blank" rel="noopener noreferrer" aria-label="Newswatch"> <!-- TODO: confirm -->
+          <img src="images/news/newswatch.png" alt="" onload="this.parentNode.classList.add('has-logo')">
+          <span class="news__name">Newswatch</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECENT NEWS -->
+  <section class="recent" id="recent-news">
+    <div class="recent__inner">
+      <header class="recent__header">
+        <h2 class="recent__title">Recent News</h2>
+        <p class="recent__sub">Updates from the library and around campus.</p>
+      </header>
+
+      <!--
+        Sample stories: replace the titles and add real photos.
+        Save photos as images/recent/recent-1.jpg ... recent-6.jpg (any 4:3 photo works).
+        Until a photo exists, the card shows a grey placeholder.
+      -->
+      <div class="recent__grid">
+        <article class="recent__card">
+          <div class="recent__media">
+            <svg class="recent__placeholder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+            <img src="images/recent/recent-1.jpg" alt="" onerror="this.style.display='none'" loading="lazy">
+          </div>
+          <h3 class="recent__name">Library Holds Orientation for New Students</h3>
+        </article>
+
+        <article class="recent__card">
+          <div class="recent__media">
+            <svg class="recent__placeholder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+            <img src="images/recent/recent-2.jpg" alt="" onerror="this.style.display='none'" loading="lazy">
+          </div>
+          <h3 class="recent__name">Kortext Training Session for Final Year Students</h3>
+        </article>
+
+        <article class="recent__card">
+          <div class="recent__media">
+            <svg class="recent__placeholder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+            <img src="images/recent/recent-3.jpg" alt="" onerror="this.style.display='none'" loading="lazy">
+          </div>
+          <h3 class="recent__name">Extended Library Hours During Examinations</h3>
+        </article>
+
+        <article class="recent__card">
+          <div class="recent__media">
+            <svg class="recent__placeholder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+            <img src="images/recent/recent-4.jpg" alt="" onerror="this.style.display='none'" loading="lazy">
+          </div>
+          <h3 class="recent__name">New Titles Added to the Engineering Collection</h3>
+        </article>
+
+        <article class="recent__card">
+          <div class="recent__media">
+            <svg class="recent__placeholder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+            <img src="images/recent/recent-5.jpg" alt="" onerror="this.style.display='none'" loading="lazy">
+          </div>
+          <h3 class="recent__name">Library Marks World Book Day With Students</h3>
+        </article>
+
+        <article class="recent__card">
+          <div class="recent__media">
+            <svg class="recent__placeholder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+            <img src="images/recent/recent-6.jpg" alt="" onerror="this.style.display='none'" loading="lazy">
+          </div>
+          <h3 class="recent__name">Workshop on Research Support for Lecturers</h3>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="footer">
+    <div class="footer__inner">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <span class="footer__crest">
+            <img src="images/crest.png" alt="Bells University of Technology crest">
+          </span>
+          <p class="footer__org">Bells University of Technology Library</p>
+          <p class="footer__motto">Chords of Knowledge</p>
+        </div>
+
+        <nav class="footer__col" aria-label="Footer">
+          <h2 class="footer__heading">Explore</h2>
+          <ul class="footer__links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#news">News</a></li>
+            <!-- Replace the href below with the real Bells website URL (same as the nav) -->
+            <li><a href="https://example.com" target="_blank" rel="noopener noreferrer">Bells website</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__col">
+          <h2 class="footer__heading">Visit us</h2>
+          <address class="footer__address">
+            Km. 8, Idiroko Road, Ota,<br>Ogun State
+          </address>
+          <a class="footer__directions" href="https://www.google.com/maps/search/?api=1&amp;query=Bells+University+of+Technology+Ota+Ogun+State" target="_blank" rel="noopener noreferrer">
+            Get directions
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <p class="footer__wordmark" aria-hidden="true">Library</p>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; <span id="year">2026</span> Bells University of Technology Library</p>
+        <a class="footer__top-link" href="#home">
+          Back to top
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- More sections will be added below as we build -->
+
+  <script src="script.js"></script>
+</body>
+</html>
